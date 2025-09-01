@@ -1,0 +1,10 @@
+.p-button {
+    border: none; 
+    border-radius: 12px;           
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #6aa7f1, #a855f7); /* gradient background */
+    color: #fff;                    /* white text for contrast */
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
